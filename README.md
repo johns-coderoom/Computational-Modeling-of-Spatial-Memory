@@ -1,4 +1,4 @@
-# 🧠 Computational Modeling of Spatial 
+# 🧠 Computational Modeling of Spatial Memory  
 
 This repository contains Python implementations of two sub-models from  
 **Bicanski & Burgess (2018), *A neural-level model of spatial memory and imagery*, eLife.**  
